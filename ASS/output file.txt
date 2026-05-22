@@ -1,0 +1,18 @@
+[*********************100%***********************]  1 of 1 completed
+===================================
+Starting Portfolio Value: 100000
+===================================
+BUY EXECUTED: 148.01
+SELL EXECUTED: 139.87
+BUY EXECUTED: 155.43
+SELL EXECUTED: 171.28
+===================================
+Final Portfolio Value: 100011.88
+===================================
+
+========== PERFORMANCE METRICS ==========
+Percentage Return on Capital: 0.01%
+Maximum Drawdown: 11.8%
+Walk-Forward Analysis Score: 82.5
+Robustness Score: 82.5
+=========================================
